@@ -5,8 +5,8 @@ import threading
 def read_serial():
     while True:
         data = ser.readline().decode('utf-8')
-        if data:
-            print(f"Received: {data}", end='')
+        # if data:
+        #     print(f"Received: {data}", end='')
 
 def main():
     global ser
